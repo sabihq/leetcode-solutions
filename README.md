@@ -55,6 +55,7 @@ My LeetCode solutions
 | [0253-meeting-rooms-ii](https://github.com/sabihq/leetcode-solutions/tree/main/0253-meeting-rooms-ii/) | Medium |
 | [0255-verify-preorder-sequence-in-binary-search-tree](https://github.com/sabihq/leetcode-solutions/tree/main/0255-verify-preorder-sequence-in-binary-search-tree/) | Medium |
 | [0275-h-index-ii](https://github.com/sabihq/leetcode-solutions/tree/main/0275-h-index-ii/) | Medium |
+| [0286-walls-and-gates](https://github.com/sabihq/leetcode-solutions/tree/main/0286-walls-and-gates/) | Medium |
 | [0289-game-of-life](https://github.com/sabihq/leetcode-solutions/tree/main/0289-game-of-life/) | Medium |
 | [0311-sparse-matrix-multiplication](https://github.com/sabihq/leetcode-solutions/tree/main/0311-sparse-matrix-multiplication/) | Medium |
 | [0322-coin-change](https://github.com/sabihq/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
@@ -274,6 +275,7 @@ My LeetCode solutions
 | [0130-surrounded-regions](https://github.com/sabihq/leetcode-solutions/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/sabihq/leetcode-solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0212-word-search-ii](https://github.com/sabihq/leetcode-solutions/tree/main/0212-word-search-ii/) | Hard |
+| [0286-walls-and-gates](https://github.com/sabihq/leetcode-solutions/tree/main/0286-walls-and-gates/) | Medium |
 | [0289-game-of-life](https://github.com/sabihq/leetcode-solutions/tree/main/0289-game-of-life/) | Medium |
 | [0311-sparse-matrix-multiplication](https://github.com/sabihq/leetcode-solutions/tree/main/0311-sparse-matrix-multiplication/) | Medium |
 | [0348-design-tic-tac-toe](https://github.com/sabihq/leetcode-solutions/tree/main/0348-design-tic-tac-toe/) | Medium |
@@ -433,6 +435,7 @@ My LeetCode solutions
 | [0207-course-schedule](https://github.com/sabihq/leetcode-solutions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/sabihq/leetcode-solutions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/sabihq/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
+| [0286-walls-and-gates](https://github.com/sabihq/leetcode-solutions/tree/main/0286-walls-and-gates/) | Medium |
 | [0322-coin-change](https://github.com/sabihq/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
 | [0399-evaluate-division](https://github.com/sabihq/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
 | [0433-minimum-genetic-mutation](https://github.com/sabihq/leetcode-solutions/tree/main/0433-minimum-genetic-mutation/) | Medium |
