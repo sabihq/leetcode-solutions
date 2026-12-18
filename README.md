@@ -122,6 +122,7 @@ My LeetCode solutions
 | [0295-find-median-from-data-stream](https://github.com/sabihq/leetcode-solutions/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0436-find-right-interval](https://github.com/sabihq/leetcode-solutions/tree/main/0436-find-right-interval/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/sabihq/leetcode-solutions/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
+| [0588-design-in-memory-file-system](https://github.com/sabihq/leetcode-solutions/tree/main/0588-design-in-memory-file-system/) | Hard |
 | [1057-campus-bikes](https://github.com/sabihq/leetcode-solutions/tree/main/1057-campus-bikes/) | Medium |
 | [1099-two-sum-less-than-k](https://github.com/sabihq/leetcode-solutions/tree/main/1099-two-sum-less-than-k/) | Easy |
 | [1133-largest-unique-number](https://github.com/sabihq/leetcode-solutions/tree/main/1133-largest-unique-number/) | Easy |
@@ -169,6 +170,7 @@ My LeetCode solutions
 | [0392-is-subsequence](https://github.com/sabihq/leetcode-solutions/tree/main/0392-is-subsequence/) | Easy |
 | [0399-evaluate-division](https://github.com/sabihq/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
 | [0433-minimum-genetic-mutation](https://github.com/sabihq/leetcode-solutions/tree/main/0433-minimum-genetic-mutation/) | Medium |
+| [0588-design-in-memory-file-system](https://github.com/sabihq/leetcode-solutions/tree/main/0588-design-in-memory-file-system/) | Hard |
 | [0604-design-compressed-string-iterator](https://github.com/sabihq/leetcode-solutions/tree/main/0604-design-compressed-string-iterator/) | Easy |
 | [0981-time-based-key-value-store](https://github.com/sabihq/leetcode-solutions/tree/main/0981-time-based-key-value-store/) | Medium |
 ## Binary Search
@@ -243,6 +245,7 @@ My LeetCode solutions
 | [0383-ransom-note](https://github.com/sabihq/leetcode-solutions/tree/main/0383-ransom-note/) | Easy |
 | [0433-minimum-genetic-mutation](https://github.com/sabihq/leetcode-solutions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0531-lonely-pixel-i](https://github.com/sabihq/leetcode-solutions/tree/main/0531-lonely-pixel-i/) | Medium |
+| [0588-design-in-memory-file-system](https://github.com/sabihq/leetcode-solutions/tree/main/0588-design-in-memory-file-system/) | Hard |
 | [0760-find-anagram-mappings](https://github.com/sabihq/leetcode-solutions/tree/main/0760-find-anagram-mappings/) | Easy |
 | [0981-time-based-key-value-store](https://github.com/sabihq/leetcode-solutions/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1133-largest-unique-number](https://github.com/sabihq/leetcode-solutions/tree/main/1133-largest-unique-number/) | Easy |
@@ -477,6 +480,7 @@ My LeetCode solutions
 | [0346-moving-average-from-data-stream](https://github.com/sabihq/leetcode-solutions/tree/main/0346-moving-average-from-data-stream/) | Easy |
 | [0348-design-tic-tac-toe](https://github.com/sabihq/leetcode-solutions/tree/main/0348-design-tic-tac-toe/) | Medium |
 | [0353-design-snake-game](https://github.com/sabihq/leetcode-solutions/tree/main/0353-design-snake-game/) | Medium |
+| [0588-design-in-memory-file-system](https://github.com/sabihq/leetcode-solutions/tree/main/0588-design-in-memory-file-system/) | Hard |
 | [0604-design-compressed-string-iterator](https://github.com/sabihq/leetcode-solutions/tree/main/0604-design-compressed-string-iterator/) | Easy |
 | [0981-time-based-key-value-store](https://github.com/sabihq/leetcode-solutions/tree/main/0981-time-based-key-value-store/) | Medium |
 ## Bit Manipulation
@@ -574,6 +578,7 @@ My LeetCode solutions
 | ------- | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/sabihq/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0212-word-search-ii](https://github.com/sabihq/leetcode-solutions/tree/main/0212-word-search-ii/) | Hard |
+| [0588-design-in-memory-file-system](https://github.com/sabihq/leetcode-solutions/tree/main/0588-design-in-memory-file-system/) | Hard |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
