@@ -102,6 +102,7 @@ My LeetCode solutions
 | [0125-valid-palindrome](https://github.com/sabihq/leetcode-solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/sabihq/leetcode-solutions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0151-reverse-words-in-a-string](https://github.com/sabihq/leetcode-solutions/tree/main/0151-reverse-words-in-a-string/) | Medium |
+| [0160-intersection-of-two-linked-lists](https://github.com/sabihq/leetcode-solutions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sabihq/leetcode-solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0202-happy-number](https://github.com/sabihq/leetcode-solutions/tree/main/0202-happy-number/) | Easy |
 | [0253-meeting-rooms-ii](https://github.com/sabihq/leetcode-solutions/tree/main/0253-meeting-rooms-ii/) | Medium |
@@ -232,6 +233,7 @@ My LeetCode solutions
 | [0138-copy-list-with-random-pointer](https://github.com/sabihq/leetcode-solutions/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0141-linked-list-cycle](https://github.com/sabihq/leetcode-solutions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/sabihq/leetcode-solutions/tree/main/0146-lru-cache/) | Medium |
+| [0160-intersection-of-two-linked-lists](https://github.com/sabihq/leetcode-solutions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0202-happy-number](https://github.com/sabihq/leetcode-solutions/tree/main/0202-happy-number/) | Easy |
 | [0205-isomorphic-strings](https://github.com/sabihq/leetcode-solutions/tree/main/0205-isomorphic-strings/) | Easy |
 | [0208-implement-trie-prefix-tree](https://github.com/sabihq/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
@@ -351,6 +353,7 @@ My LeetCode solutions
 | [0138-copy-list-with-random-pointer](https://github.com/sabihq/leetcode-solutions/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0141-linked-list-cycle](https://github.com/sabihq/leetcode-solutions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/sabihq/leetcode-solutions/tree/main/0146-lru-cache/) | Medium |
+| [0160-intersection-of-two-linked-lists](https://github.com/sabihq/leetcode-solutions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0708-insert-into-a-sorted-circular-linked-list](https://github.com/sabihq/leetcode-solutions/tree/main/0708-insert-into-a-sorted-circular-linked-list/) | Medium |
 | [1474-delete-n-nodes-after-m-nodes-of-a-linked-list](https://github.com/sabihq/leetcode-solutions/tree/main/1474-delete-n-nodes-after-m-nodes-of-a-linked-list/) | Easy |
 ## Union-Find
