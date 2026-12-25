@@ -354,6 +354,7 @@ My LeetCode solutions
 | [0141-linked-list-cycle](https://github.com/sabihq/leetcode-solutions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/sabihq/leetcode-solutions/tree/main/0146-lru-cache/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/sabihq/leetcode-solutions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
+| [0206-reverse-linked-list](https://github.com/sabihq/leetcode-solutions/tree/main/0206-reverse-linked-list/) | Easy |
 | [0708-insert-into-a-sorted-circular-linked-list](https://github.com/sabihq/leetcode-solutions/tree/main/0708-insert-into-a-sorted-circular-linked-list/) | Medium |
 | [1474-delete-n-nodes-after-m-nodes-of-a-linked-list](https://github.com/sabihq/leetcode-solutions/tree/main/1474-delete-n-nodes-after-m-nodes-of-a-linked-list/) | Easy |
 ## Union-Find
@@ -369,6 +370,7 @@ My LeetCode solutions
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/sabihq/leetcode-solutions/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/sabihq/leetcode-solutions/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0206-reverse-linked-list](https://github.com/sabihq/leetcode-solutions/tree/main/0206-reverse-linked-list/) | Easy |
 | [0255-verify-preorder-sequence-in-binary-search-tree](https://github.com/sabihq/leetcode-solutions/tree/main/0255-verify-preorder-sequence-in-binary-search-tree/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
