@@ -171,6 +171,7 @@ My LeetCode solutions
 | [0392-is-subsequence](https://github.com/sabihq/leetcode-solutions/tree/main/0392-is-subsequence/) | Easy |
 | [0399-evaluate-division](https://github.com/sabihq/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
 | [0433-minimum-genetic-mutation](https://github.com/sabihq/leetcode-solutions/tree/main/0433-minimum-genetic-mutation/) | Medium |
+| [0438-find-all-anagrams-in-a-string](https://github.com/sabihq/leetcode-solutions/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0588-design-in-memory-file-system](https://github.com/sabihq/leetcode-solutions/tree/main/0588-design-in-memory-file-system/) | Hard |
 | [0604-design-compressed-string-iterator](https://github.com/sabihq/leetcode-solutions/tree/main/0604-design-compressed-string-iterator/) | Easy |
 | [0981-time-based-key-value-store](https://github.com/sabihq/leetcode-solutions/tree/main/0981-time-based-key-value-store/) | Medium |
@@ -210,6 +211,7 @@ My LeetCode solutions
 | [0076-minimum-window-substring](https://github.com/sabihq/leetcode-solutions/tree/main/0076-minimum-window-substring/) | Hard |
 | [0209-minimum-size-subarray-sum](https://github.com/sabihq/leetcode-solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/sabihq/leetcode-solutions/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0438-find-all-anagrams-in-a-string](https://github.com/sabihq/leetcode-solutions/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -246,6 +248,7 @@ My LeetCode solutions
 | [0353-design-snake-game](https://github.com/sabihq/leetcode-solutions/tree/main/0353-design-snake-game/) | Medium |
 | [0383-ransom-note](https://github.com/sabihq/leetcode-solutions/tree/main/0383-ransom-note/) | Easy |
 | [0433-minimum-genetic-mutation](https://github.com/sabihq/leetcode-solutions/tree/main/0433-minimum-genetic-mutation/) | Medium |
+| [0438-find-all-anagrams-in-a-string](https://github.com/sabihq/leetcode-solutions/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0531-lonely-pixel-i](https://github.com/sabihq/leetcode-solutions/tree/main/0531-lonely-pixel-i/) | Medium |
 | [0588-design-in-memory-file-system](https://github.com/sabihq/leetcode-solutions/tree/main/0588-design-in-memory-file-system/) | Hard |
 | [0760-find-anagram-mappings](https://github.com/sabihq/leetcode-solutions/tree/main/0760-find-anagram-mappings/) | Easy |
